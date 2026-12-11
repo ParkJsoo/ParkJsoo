@@ -56,6 +56,5 @@
 **[MotionBrain ↗](https://github.com/ParkJsoo/motionbrain)** · 영상 기반 행동 예측
 
 두 카메라의 관측, 시연 데이터, 예측 모델과 실물 제어를 연결하는 개인 프로젝트입니다.
-현재는 접근 정책을 개발·검증하고 있으며, 새 배치에서의 무개입 집기와 고정 정책 반복 평가는 다음 과제입니다.
 
 [구현과 실험 기록](https://github.com/ParkJsoo/motionbrain/blob/main/PORTFOLIO.md) · [학습·평가 설계](https://github.com/ParkJsoo/motionbrain/blob/main/docs/visual-action-learning.md)
