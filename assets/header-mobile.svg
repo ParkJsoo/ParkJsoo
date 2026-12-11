@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-labelledby="title desc">
+  <title id="title">Henry · 박정수</title>
+  <desc id="desc">컴퓨터 비전, 머신러닝, 시스템. 작은 화면에서도 읽을 수 있는 프로필 배너.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#40524b"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#14201b"/><stop offset="1" stop-color="#0e1713"/></linearGradient>
+  </defs>
+  <rect width="600" height="330" rx="16" fill="url(#fade)"/>
+  <rect x="340" width="260" height="330" fill="url(#grid)" opacity=".7"/>
+  <rect x="36" y="35" width="22" height="4" rx="2" fill="#c7ef78"/>
+  <text x="72" y="43" fill="#b0bdb5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" letter-spacing="2">PARKJSOO</text>
+  <text x="31" y="163" fill="#ecf5e9" font-family="Arial, Helvetica, sans-serif" font-size="108" font-weight="700" letter-spacing="-6">Henry<tspan fill="#c7ef78">.</tspan></text>
+  <text x="37" y="207" fill="#b6c4ba" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="27">박정수</text>
+  <text x="37" y="265" fill="#c7ef78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" letter-spacing="1">COMPUTER VISION</text>
+  <text x="37" y="302" fill="#c7ef78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" letter-spacing="1">MACHINE LEARNING / SYSTEMS</text>
+  <g fill="none" stroke="#c7ef78" stroke-width="2">
+    <rect x="400" y="84" width="64" height="64" rx="9" opacity=".35"/>
+    <rect x="428" y="56" width="64" height="64" rx="9" opacity=".65"/>
+    <rect x="456" y="84" width="64" height="64" rx="9" opacity=".9"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Henry · 박정수</title>
+  <desc id="desc">컴퓨터 비전, 머신러닝, 시스템. 짙은 녹색 바탕과 연두색 점으로 구성한 프로필 배너.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#40524b"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#14201b"/><stop offset="1" stop-color="#0e1713"/></linearGradient>
+    <linearGradient id="signal" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8bdacb"/><stop offset="1" stop-color="#c7ef78"/></linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="16" fill="url(#fade)"/>
+  <rect x="650" width="550" height="330" fill="url(#grid)" opacity=".7"/>
+  <rect x="48" y="45" width="26" height="4" rx="2" fill="#c7ef78"/>
+  <text x="87" y="51" fill="#b0bdb5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="2">PARKJSOO</text>
+  <text x="45" y="184" fill="#ecf5e9" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="700" letter-spacing="-7">Henry<tspan fill="#c7ef78">.</tspan></text>
+  <text x="51" y="226" fill="#b6c4ba" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="22">박정수</text>
+  <text x="51" y="284" fill="#c7ef78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="2">COMPUTER VISION / MACHINE LEARNING / SYSTEMS</text>
+  <g transform="translate(785,72)" fill="none" stroke="url(#signal)" stroke-width="2">
+    <rect x="0" y="48" width="112" height="112" rx="16" opacity=".35"/>
+    <rect x="48" y="0" width="112" height="112" rx="16" opacity=".65"/>
+    <rect x="96" y="48" width="112" height="112" rx="16" opacity=".9"/>
+    <path d="M-60 104H0M208 104H278" opacity=".4"/>
+  </g>
+  <g fill="#c7ef78"><circle cx="833" cy="120" r="5"/><circle cx="945" cy="184" r="5"/><circle cx="993" cy="176" r="5"/></g>
+  <g fill="#8bdacb"><circle cx="785" cy="176" r="4"/><circle cx="881" cy="120" r="4"/></g>
+</svg>
