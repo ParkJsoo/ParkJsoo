@@ -7,7 +7,7 @@
 
 [블로그](https://velog.io/@integer) · [LinkedIn](https://www.linkedin.com/in/jeongsu-park-%EB%B0%95%EC%A0%95%EC%88%98-2b1504375/)
 
-안녕하세요. 소프트웨어 개발자 **박정수(Henry)**입니다. React와 Vue로 웹 서비스를, React Native로 모바일 앱을 만듭니다. API는 Python과 FastAPI로 개발합니다.
+안녕하세요. 소프트웨어 개발자 <strong>박정수(Henry)</strong>입니다. React와 Vue로 웹 서비스를, React Native로 모바일 앱을 만듭니다. API는 Python과 FastAPI로 개발합니다.
 
 요즘은 **컴퓨터 비전과 머신러닝**에 집중하고 있습니다. 영상에서 물체의 위치를 찾고 다음 움직임을 예측한 뒤, 실제 움직임과 비교해 어디서 오차가 생겼는지 살펴봅니다.
 
